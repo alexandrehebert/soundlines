@@ -18,3 +18,7 @@ it('ships exactly one ACE-Step preview for every genre not pending a preview', (
 it('only lists existing genres as pending previews', () => {
   expect([...PENDING_GENRE_PREVIEWS].filter((id) => !genreIds.includes(id))).toEqual([])
 })
+
+it('keeps the sludge metal preview hidden until it is produced', () => {
+  expect(hasGenrePreview('genre:sludge-metal')).toBe(false)
+})

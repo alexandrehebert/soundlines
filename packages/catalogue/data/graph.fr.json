@@ -1,5 +1,19 @@
 {
   "nodes": {
+    "genre:sludge-metal": {
+      "description": "Un style de metal lent et lourd qui mêle doom metal et punk hardcore. Apparue dans les années 1980, cette musique s’est développée notamment dans l’État de Washington et en Louisiane."
+    },
+    "artist:melvins": {
+      "description": "Groupe de l’État de Washington dont le premier album, Gluey Porch Treatments, paru en 1987, a contribué à établir le son du sludge metal."
+    },
+    "artist:eyehategod": {
+      "description": "Groupe de sludge metal de La Nouvelle-Orléans dont l’album Take As Needed For Pain, paru en 1993, a contribué à définir le genre.",
+      "estimateNote": "La démo de 1989 sert de repère chronologique ; elle ne correspond pas à un début de carrière vérifié."
+    },
+    "artist:iron-monkey": {
+      "description": "Groupe de sludge metal de Nottingham dont l’album Our Problem, paru en 1998, a contribué à définir le sludge britannique.",
+      "estimateNote": "L’album de 1998 sert de repère chronologique ; il ne correspond pas à un début de carrière vérifié."
+    },
     "genre:acid-jazz": {
       "description": "Un mouvement britannique des clubs et du disque qui a rapproché jazz-funk et soul-jazz du hip-hop, du funk et de la culture dance. Le terme apparaît à Londres en 1987 et s’associe au label Acid Jazz et à des artistes comme le James Taylor Quartet, Brand New Heavies et Jamiroquai. Le label et la scène se poursuivent au-delà des années 1990 : l’acid jazz relève davantage d’un vaste mouvement évolutif que d’un style aux frontières fixes."
     },

@@ -119,7 +119,7 @@ Every genre **must** have a `family`. Lanes are rendered in this order:
 | `country-folk`      | Country & Folk         | 16      | country, honky-tonk, alt-country, Americana, folk, Baul songs, khoomei |
 | `rock`              | Rock                   | 12     | rock and roll, blues-rock, hard-rock, krautrock, surf-rock |
 | `alternative-punk`  | Alternative & Punk     | 17     | punk, post-punk, indie-rock, grunge, shoegaze, new-wave |
-| `metal`             | Metal                  | 11      | heavy, thrash, death, black, doom, nu, industrial metal, metalcore |
+| `metal`             | Metal                  | 12      | heavy, thrash, death, black, doom, sludge, nu, industrial metal, metalcore |
 | `pop`               | Pop                    | 16      | pop, girl groups, synth-pop, K-pop, J-pop |
 | `hip-hop`           | Hip-hop                | 19     | regional rap, boom bap, jazz rap, crunk, G-funk, hyphy, trap, drill, grime |
 | `reggae`            | Reggae & Ska           | 9      | calypso, soca, ska, rocksteady, reggae, dub, dancehall |
@@ -133,7 +133,7 @@ Every genre **must** have a `family`. Lanes are rendered in this order:
 | `techno`            | Techno & Trance        | 10      | techno styles, trance, psytrance, gabber, hardstyle |
 | `breakbeat-bass`    | Breakbeat & Bass       | 9      | breakbeat hardcore, jungle, drum and bass, garage, dubstep, breakcore |
 
-These are navigational families, not strict genre ancestry. The 240 genres
+These are navigational families, not strict genre ancestry. The 241 genres
 currently have 3–20 members per family: enough granularity to avoid an oversized
 Electronic lane without creating one-genre lanes. Keep related styles together
 as the catalogue grows, and revisit the grouping if it becomes unbalanced rather

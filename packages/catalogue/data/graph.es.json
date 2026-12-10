@@ -1,5 +1,19 @@
 {
   "nodes": {
+    "genre:sludge-metal": {
+      "description": "Un estilo de metal lento y pesado que combina doom metal y hardcore punk. Surgido en la década de 1980, se desarrolló en escenas como las del estado de Washington y Luisiana."
+    },
+    "artist:melvins": {
+      "description": "Grupo del estado de Washington cuyo debut de 1987, Gluey Porch Treatments, contribuyó a establecer el sonido del sludge metal."
+    },
+    "artist:eyehategod": {
+      "description": "Grupo de sludge metal de Nueva Orleans cuyo álbum de 1993 Take As Needed For Pain ayudó a definir el género.",
+      "estimateNote": "La maqueta de 1989 sirve de referencia cronológica; no representa un inicio de carrera verificado."
+    },
+    "artist:iron-monkey": {
+      "description": "Grupo de sludge metal de Nottingham cuyo álbum de 1998 Our Problem ayudó a definir el sludge británico.",
+      "estimateNote": "El álbum de 1998 sirve de referencia cronológica; no representa un inicio de carrera verificado."
+    },
     "artist:13th-floor-elevators": {
       "description": "Grupo de rock psicodélico de Austin, Texas, formado en 1965 en torno a Roky Erickson, Tommy Hall y Stacy Sutherland; la jarra amplificada de Hall y la voz de Erickson ayudaron a definir su sonido. La banda se disolvió en 1969."
     },
