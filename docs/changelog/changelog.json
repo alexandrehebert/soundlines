@@ -2,6 +2,60 @@
   "version": 4,
   "entries": [
     {
+      "commit": "1762f7a2f2d897c20920a8dfb08acf6ee5fc40dc",
+      "parent": "6ad4d8f53012bfa9d515fb9f411d1930e1a85ad4",
+      "date": "2026-12-10T12:11:19-05:00",
+      "subject": "Close blocked-source issues when Copilot allowlists their hosts",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/DATA.md"
+            },
+            {
+              "status": "M",
+              "path": "scripts/graph/blockedSources.mjs"
+            },
+            {
+              "status": "M",
+              "path": "scripts/graph/syncSourceAccess.mjs"
+            },
+            {
+              "status": "M",
+              "path": "scripts/graph/syncSourceAccess.test.ts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "6ad4d8f53012bfa9d515fb9f411d1930e1a85ad4",
+      "parent": "cfd2ec34b1f3f70741db35051f8ba731c37392e0",
+      "date": "2026-12-10T12:09:46-05:00",
+      "subject": "Use Source prefix for blocked-host issues",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "scripts/graph/blockedSources.mjs"
+            },
+            {
+              "status": "M",
+              "path": "scripts/graph/blockedSources.test.ts"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "commit": "8944cc33edebb68cbe93226e7ea6688590b63e2a",
       "parent": "c2f387fb298eeb055212409a7896c62f6b589c9b",
       "date": "2026-12-10T12:07:33-05:00",

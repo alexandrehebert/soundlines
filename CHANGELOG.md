@@ -12,6 +12,18 @@ Graph summaries count added, updated and removed entities; follow the commit lin
 The [full JSON audit](./docs/changelog/changelog.json) records every changed file, its Git status and all changed graph entity IDs.
 Preview/loop entries document committed assets and production records, not untracked raw renders or listening approval.
 
+## 2026-12-10 — Close blocked-source issues when Copilot allowlists their hosts
+
+[1762f7a2](https://github.com/alexandrehebert/soundlines/commit/1762f7a2f2d897c20920a8dfb08acf6ee5fc40dc)
+
+- graph: 4 changed files
+
+## 2026-12-10 — Use Source prefix for blocked-host issues
+
+[6ad4d8f5](https://github.com/alexandrehebert/soundlines/commit/6ad4d8f53012bfa9d515fb9f411d1930e1a85ad4)
+
+- graph: 2 changed files
+
 ## 2026-12-10 — Verify sources for recent Copilot graph additions
 
 [8944cc33](https://github.com/alexandrehebert/soundlines/commit/8944cc33edebb68cbe93226e7ea6688590b63e2a)
