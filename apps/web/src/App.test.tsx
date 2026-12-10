@@ -437,11 +437,23 @@ describe('Soundtrails landing', () => {
   }
 
   it.each([false, true])('shows the latest new History event on landing v3=%s', (landingV3) => {
-    const markup = renderHome(rawGraph as MusicGraph, false, 'en', false, landingV3)
+    const source: MusicGraph = {
+      ...graph,
+      nodes: [
+        ...graph.nodes,
+        { id: 'event:older', type: 'event', name: 'Older event', period: { start: 2000 }, addedOn: '2026-11-12' },
+        { id: 'event:latest', type: 'event', name: 'Latest event', period: { start: 2024 }, addedOn: '2026-11-13' },
+        { id: 'artist:newer', type: 'artist', name: 'Newer artist', period: { start: 2020 }, addedOn: '2026-12-10' },
+      ],
+    }
+    const markup = renderHome(source, false, 'en', false, landingV3)
     const heading = landingV3 ? 'history-recent-heading' : 'recent-heading'
     const recent = markup.split(`id="${heading}"`)[1]?.split('</section>')[0]
-    expect(recent).toContain('Tyla wins the first Best African Music Performance Grammy')
+    expect(recent).toContain('Latest event')
     expect(recent).toContain('dateTime="2026-11-13"')
+    expect(recent!.indexOf('Latest event')).toBeLessThan(recent!.indexOf('Older event'))
+    if (landingV3) expect(recent).not.toContain('Newer artist')
+    else expect(recent).toContain('Newer artist')
   })
 
   it('keeps the timeline call to action while the flag is off', () => {
