@@ -1,0 +1,39 @@
+name: Graph blocked sources
+
+on:
+  schedule:
+    - cron: '23 13 * * *'
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Copilot Actions run ID to rescan (optional)'
+        type: string
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: graph-blocked-sources
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Collect Copilot firewall warnings
+        run: node scripts/graph/blockedSources.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COPILOT_RUN_ID: ${{ inputs.run_id }}

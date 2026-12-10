@@ -124,6 +124,19 @@ Keep `en.wikipedia.org` and `musicbrainz.org` allowlisted so the agent can disco
 through their APIs instead of guessing them; it prefers hosts the graph already cites.
 See [GitHub's firewall documentation](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-the-firewall).
 
+The [Graph blocked sources workflow](../.github/workflows/graph-blocked-sources.yml) checks the
+past seven days of completed Copilot Actions runs daily. It uses the Copilot-linked graph issue
+to identify graph work, then checks the job logs, PR body, and Copilot comments for firewall
+warnings. Each new hostname gets one issue labeled `graph:blocked-source` with a link to the
+original warning. The issue stores the hostname only. Open the warning for the exact address
+and command, and check whether it is a source you want to allow.
+
+If you approve a source, add the narrowest trusted rule in Copilot's internet access settings.
+Close the review issue once you have decided. Closing it records your decision for that hostname
+and repeat blocks do not reopen it. You can run the workflow from **Actions > Graph blocked
+sources > Run workflow** with a specific Copilot Actions run ID to check an older run. If the
+job logs have expired or are unavailable, the workflow can still read warnings preserved on the PR.
+
 A green assignment workflow means Copilot was assigned, not that graph editing succeeded.
 Check the agent session and PR for blocked-source warnings and completed validation.
 If an existing PR is blocked, fix access and ask `@copilot` in that PR to continue the graph
