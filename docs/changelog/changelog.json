@@ -2,6 +2,248 @@
   "version": 4,
   "entries": [
     {
+      "commit": "10ce8f8ec0fa49f2705b5cc56da4a9da63564dea",
+      "parent": "3dda7e2e721739aa05baedc36d5491f88644126a",
+      "date": "2026-12-09T21:42:55-05:00",
+      "subject": "Merge pull request #8 from alexandrehebert/copilot/add-sludge-music-genre",
+      "merge": true,
+      "entities": [],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/audits/graph-edge-coverage.csv"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.de.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.es.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.fr.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.it.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/review-status.json"
+            }
+          ]
+        },
+        {
+          "category": "app",
+          "files": [
+            {
+              "status": "M",
+              "path": "apps/web/src/graph/catalogue.test.ts"
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "nodes": {
+          "added": [],
+          "updated": [],
+          "removed": []
+        },
+        "edges": {
+          "added": [],
+          "updated": [],
+          "removed": []
+        }
+      }
+    },
+    {
+      "commit": "22df791b29377c5438a28148a0df4c9f3131bd69",
+      "parent": "28e21a5261466d88a7eada44f44b38b88e2eed94",
+      "date": "2026-12-10T02:40:00Z",
+      "subject": "Stabilize recent history landing test",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "app",
+          "files": [
+            {
+              "status": "M",
+              "path": "apps/web/src/App.test.tsx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "28e21a5261466d88a7eada44f44b38b88e2eed94",
+      "parent": "70146c366700323b9bf73ce1b897e08f00164987",
+      "date": "2026-12-10T02:32:14Z",
+      "subject": "Add sludge metal to music graph",
+      "merge": false,
+      "entities": [
+        {
+          "category": "graph",
+          "items": [
+            {
+              "id": "artist:eyehategod",
+              "name": "Eyehategod",
+              "status": "added"
+            },
+            {
+              "id": "artist:iron-monkey",
+              "name": "Iron Monkey",
+              "status": "added"
+            },
+            {
+              "id": "artist:melvins",
+              "name": "Melvins",
+              "status": "added"
+            },
+            {
+              "id": "genre:doom-metal",
+              "name": "Doom metal",
+              "status": "updated"
+            },
+            {
+              "id": "genre:hardcore-punk",
+              "name": "Hardcore punk",
+              "status": "updated"
+            },
+            {
+              "id": "genre:sludge-metal",
+              "name": "Sludge metal",
+              "status": "added"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/GRAPH.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/audits/graph-edge-coverage.csv"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/edges/key__eyehategod-sludge-metal.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/edges/key__iron-monkey-sludge-metal.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/edges/key__melvins-sludge-metal.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/edges/lineage__sludge-metal-doom-metal.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/edges/lineage__sludge-metal-hardcore-punk.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/nodes/artist/eyehategod.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/nodes/artist/iron-monkey.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/nodes/artist/melvins.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/nodes/genre/sludge-metal.md"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.de.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.es.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.fr.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.it.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/review-status.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/src/genrePreviews.ts"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/src/genreSamples.test.ts"
+            }
+          ]
+        },
+        {
+          "category": "app",
+          "files": [
+            {
+              "status": "M",
+              "path": "apps/web/src/graph/catalogue.test.ts"
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "nodes": {
+          "added": [
+            "artist:eyehategod",
+            "artist:iron-monkey",
+            "artist:melvins",
+            "genre:sludge-metal"
+          ],
+          "updated": [],
+          "removed": []
+        },
+        "edges": {
+          "added": [
+            "key:eyehategod-sludge-metal",
+            "key:iron-monkey-sludge-metal",
+            "key:melvins-sludge-metal",
+            "lineage:sludge-metal-doom-metal",
+            "lineage:sludge-metal-hardcore-punk"
+          ],
+          "updated": [],
+          "removed": []
+        }
+      }
+    },
+    {
       "commit": "0d4a701ca9a7df3b90e930aa9edaa0eb3fd02434",
       "parent": "6388718b8d05d560b7d8db1bd8fdc685df435e09",
       "date": "2026-12-10T02:38:22Z",

@@ -12,6 +12,34 @@ Graph summaries count added, updated and removed entities; follow the commit lin
 The [full JSON audit](./docs/changelog/changelog.json) records every changed file, its Git status and all changed graph entity IDs.
 Preview/loop entries document committed assets and production records, not untracked raw renders or listening approval.
 
+## 2026-12-09 — Merge pull request #8 from alexandrehebert/copilot/add-sludge-music-genre
+
+[10ce8f8e](https://github.com/alexandrehebert/soundlines/commit/10ce8f8ec0fa49f2705b5cc56da4a9da63564dea) (merge)
+
+Graph nodes: +0 / ~0 / -0.
+
+Graph edges: +0 / ~0 / -0.
+
+- graph: 7 changed files
+- app: 1 changed file
+
+## 2026-12-10 — Stabilize recent history landing test
+
+[22df791b](https://github.com/alexandrehebert/soundlines/commit/22df791b29377c5438a28148a0df4c9f3131bd69)
+
+- app: 1 changed file
+
+## 2026-12-10 — Add sludge metal to music graph
+
+[28e21a52](https://github.com/alexandrehebert/soundlines/commit/28e21a5261466d88a7eada44f44b38b88e2eed94)
+
+Graph nodes: +4 / ~0 / -0.
+
+Graph edges: +5 / ~0 / -0.
+
+- graph: 19 changed files
+- app: 1 changed file
+
 ## 2026-12-10 — Add Frank Sinatra to vocal jazz graph
 
 [0d4a701c](https://github.com/alexandrehebert/soundlines/commit/0d4a701ca9a7df3b90e930aa9edaa0eb3fd02434)
