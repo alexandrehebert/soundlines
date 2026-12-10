@@ -2,6 +2,56 @@
   "version": 4,
   "entries": [
     {
+      "commit": "22f492b168c92622c3a9487e826e17a7461dfe69",
+      "parent": "d9779231ea213e4cd56d53b72cc454111e08a4ec",
+      "date": "2026-12-09T22:06:25-05:00",
+      "subject": "Keep mobile timeline search field in place on open",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "app",
+          "files": [
+            {
+              "status": "M",
+              "path": "apps/web/src/design-system/navigation/SearchBar.tsx"
+            },
+            {
+              "status": "M",
+              "path": "apps/web/src/stories/SearchBar.stories.tsx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "commit": "d9779231ea213e4cd56d53b72cc454111e08a4ec",
+      "parent": "183b7816f35922a1b65c3049055518a73b60d5ae",
+      "date": "2026-12-09T22:04:37-05:00",
+      "subject": "Avoid spinning the landing vinyl during touch navigation",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "app",
+          "files": [
+            {
+              "status": "M",
+              "path": "apps/web/src/App.test.tsx"
+            },
+            {
+              "status": "M",
+              "path": "apps/web/src/design-system/foundations/index.css"
+            },
+            {
+              "status": "M",
+              "path": "apps/web/src/stories/Home.stories.tsx"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "commit": "10ce8f8ec0fa49f2705b5cc56da4a9da63564dea",
       "parent": "3dda7e2e721739aa05baedc36d5491f88644126a",
       "date": "2026-12-09T21:42:55-05:00",

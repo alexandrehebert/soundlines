@@ -12,6 +12,18 @@ Graph summaries count added, updated and removed entities; follow the commit lin
 The [full JSON audit](./docs/changelog/changelog.json) records every changed file, its Git status and all changed graph entity IDs.
 Preview/loop entries document committed assets and production records, not untracked raw renders or listening approval.
 
+## 2026-12-09 — Keep mobile timeline search field in place on open
+
+[22f492b1](https://github.com/alexandrehebert/soundlines/commit/22f492b168c92622c3a9487e826e17a7461dfe69)
+
+- app: 2 changed files
+
+## 2026-12-09 — Avoid spinning the landing vinyl during touch navigation
+
+[d9779231](https://github.com/alexandrehebert/soundlines/commit/d9779231ea213e4cd56d53b72cc454111e08a4ec)
+
+- app: 3 changed files
+
 ## 2026-12-09 — Merge pull request #8 from alexandrehebert/copilot/add-sludge-music-genre
 
 [10ce8f8e](https://github.com/alexandrehebert/soundlines/commit/10ce8f8ec0fa49f2705b5cc56da4a9da63564dea) (merge)
