@@ -1085,6 +1085,23 @@
       "description": "Jazz singer whose rhythmic phrasing and expressive interpretation reshaped popular-song performance. Began singing in Harlem clubs around 1930–31 and recorded from 1933 through 1959."
     },
     {
+      "id": "artist:frank-sinatra",
+      "type": "artist",
+      "name": "Frank Sinatra",
+      "kind": "person",
+      "addedOn": "2026-12-10",
+      "period": {
+        "start": 1935,
+        "end": 1995,
+        "precision": "year"
+      },
+      "description": "American singer known for his expressive interpretations of popular songs. He sang with the Harry James and Tommy Dorsey bands before a solo career that included influential recordings with arranger Nelson Riddle.",
+      "sources": [
+        "https://www.loc.gov/exhibits/jazz-singers/online-exhibition.html#obj013",
+        "https://www.latimes.com/local/obituaries/la-me-frank-sinatra-19980516-20160511-snap-story.html"
+      ]
+    },
+    {
       "id": "artist:black-sabbath",
       "type": "artist",
       "name": "Black Sabbath",
@@ -39502,6 +39519,17 @@
       ],
       "confidence": "high",
       "note": "NMAAHC identifies her as an American jazz singer; Smithsonian spotlight describes her as one of the most influential jazz vocalists. Direct support for vocal jazz, though the spotlight page itself returned 404 to browser retrieval."
+    },
+    {
+      "id": "key:frank-sinatra-vocal-jazz",
+      "type": "key_artist_of",
+      "from": "artist:frank-sinatra",
+      "to": "genre:vocal-jazz",
+      "confidence": "high",
+      "sources": [
+        "https://www.loc.gov/exhibits/jazz-singers/online-exhibition.html#obj013",
+        "https://www.latimes.com/local/obituaries/la-me-frank-sinatra-19980516-20160511-snap-story.html"
+      ]
     },
     {
       "id": "key:blackpink-k-pop",

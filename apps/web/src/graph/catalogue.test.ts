@@ -20,6 +20,21 @@ import {
 const graph = rawGraph as MusicGraph
 
 describe('graph.json integrity', () => {
+  it('connects Frank Sinatra to vocal jazz on the artist timeline', () => {
+    const index = buildIndex(graph)
+    const sinatra = index.nodeById.get('artist:frank-sinatra')
+    expect(sinatra).toMatchObject({
+      name: 'Frank Sinatra', kind: 'person', period: { start: 1935, end: 1995 },
+    })
+    expect(graph.edges).toContainEqual(expect.objectContaining({
+      id: 'key:frank-sinatra-vocal-jazz',
+      type: 'key_artist_of',
+      from: 'artist:frank-sinatra',
+      to: 'genre:vocal-jazz',
+    }))
+    expect(artistFamily(index, sinatra!)).toBe('jazz')
+  })
+
   it('uses valid optional confidence values for node accounts', () => {
     for (const node of graph.nodes) {
       if (node.confidence !== undefined) {
