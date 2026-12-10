@@ -81,8 +81,8 @@ body {
 .soundlines-home-transition::view-transition-group(soundlines-detail-sheet) { z-index: 1; }
 .soundlines-home-transition::view-transition-group(soundlines-explorer-navigation) { z-index: 2; }
 
-/* On narrow screens the vinyl overflows the clipped hero card, so it fades with the page. */
-@media (width > 42rem) {
+/* Keep the vinyl in the page snapshot on touch devices and where the hero clips it. */
+@media (width > 42rem) and (hover: hover) and (pointer: fine) {
   .soundlines-home-transition .discovery-record-perspective { view-transition-name: soundlines-vinyl; }
 }
 

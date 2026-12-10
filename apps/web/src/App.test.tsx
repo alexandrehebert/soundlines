@@ -420,6 +420,13 @@ describe('landing view transition', () => {
     expect(css).toContain('.soundlines-home-transition::view-transition-group(soundlines-detail-sheet) { z-index: 1; }')
     expect(css).toContain('.soundlines-home-transition::view-transition-group(soundlines-explorer-navigation) { z-index: 2; }')
   })
+
+  it('captures a separate landing vinyl snapshot only when the layout fits and the primary pointer supports hover', () => {
+    const css = readFileSync(new URL('./design-system/foundations/index.css', import.meta.url), 'utf8')
+    const captureRule = '.soundlines-home-transition .discovery-record-perspective { view-transition-name: soundlines-vinyl; }'
+    expect(css).toContain(`@media (width > 42rem) and (hover: hover) and (pointer: fine) {\n  ${captureRule}\n}`)
+    expect(css.split(captureRule)).toHaveLength(2)
+  })
 })
 
 describe('Soundtrails landing', () => {

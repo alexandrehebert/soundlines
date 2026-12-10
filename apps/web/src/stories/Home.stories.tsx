@@ -25,6 +25,20 @@ export const Default: Story = {
   },
 }
 
+export const VinylSnapshot: Story = {
+  globals: { viewport: { value: 'tablet', isRotated: false } },
+  decorators: [(Story) => <div className="soundlines-home-transition"><Story /></div>],
+  play: async ({ canvasElement }) => {
+    const record = canvasElement.querySelector('.discovery-record-perspective')
+    if (!record) throw new Error('Turntable record is missing')
+    const viewport = canvasElement.ownerDocument.defaultView!
+    const useSeparateSnapshot = viewport.matchMedia('(width > 42rem)').matches
+      && viewport.matchMedia('(hover: hover)').matches
+      && viewport.matchMedia('(pointer: fine)').matches
+    expect(getComputedStyle(record).viewTransitionName).toBe(useSeparateSnapshot ? 'soundlines-vinyl' : 'none')
+  },
+}
+
 const checkTurntableArtwork = async ({ canvasElement }: { canvasElement: HTMLElement }) => {
   await canvasElement.ownerDocument.fonts.ready
   const record = canvasElement.querySelector<HTMLElement>('.discovery-record-perspective')
