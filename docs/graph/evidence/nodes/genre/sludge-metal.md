@@ -7,10 +7,10 @@ Graph ID `genre:sludge-metal`
 
 ## Sources checked
 - [Metal Hammer, A beginner's guide to sludge metal](https://www.loudersound.com/features/beginners-guide-to-sludge-metal) — describes sludge as combining doom and hardcore, developing by the end of the 1980s, with scenes in Washington and Louisiana.
-- [Wikipedia, Sludge metal](https://en.wikipedia.org/wiki/Sludge_metal) — supplementary overview of the genre and its early history.
+- [Bandcamp Daily, Sludge Metal: Doom’s Filthier Sibling](https://daily.bandcamp.com/lists/sludge-metal-list) — traces doom and punk roots, the Melvins in Washington, and early New Orleans sludge including Eyehategod.
 
 ## Assessment
-The metal family, broad 1980s placement and description are supported by Metal Hammer. The decade does not claim a precise or uncontested origin.
+Metal Hammer and Bandcamp Daily support the broad 1980s placement and the doom and hardcore roots. The 1987 Melvins debut is a documented milestone within that decade.
 
 ## Remaining uncertainty
 The boundaries and origins of the style are gradual and debated.

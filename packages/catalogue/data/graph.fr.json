@@ -7,12 +7,10 @@
       "description": "Groupe de l’État de Washington dont le premier album, Gluey Porch Treatments, paru en 1987, a contribué à établir le son du sludge metal."
     },
     "artist:eyehategod": {
-      "description": "Groupe de sludge metal de La Nouvelle-Orléans dont l’album Take As Needed For Pain, paru en 1993, a contribué à définir le genre.",
-      "estimateNote": "La démo de 1989 sert de repère chronologique ; elle ne correspond pas à un début de carrière vérifié."
+      "description": "Groupe de sludge metal de La Nouvelle-Orléans dont l’album Take As Needed For Pain, paru en 1993, a contribué à définir le genre."
     },
     "artist:iron-monkey": {
-      "description": "Groupe de sludge metal de Nottingham dont l’album Our Problem, paru en 1998, a contribué à définir le sludge britannique.",
-      "estimateNote": "L’album de 1998 sert de repère chronologique ; il ne correspond pas à un début de carrière vérifié."
+      "description": "Ce groupe de Nottingham a contribué à définir le sludge metal britannique avec son album Our Problem (1998). Il s’est séparé en 1999 et est revenu en 2017 avec une nouvelle formation."
     },
     "genre:acid-jazz": {
       "description": "Un mouvement britannique des clubs et du disque qui a rapproché jazz-funk et soul-jazz du hip-hop, du funk et de la culture dance. Le terme apparaît à Londres en 1987 et s’associe au label Acid Jazz et à des artistes comme le James Taylor Quartet, Brand New Heavies et Jamiroquai. Le label et la scène se poursuivent au-delà des années 1990 : l’acid jazz relève davantage d’un vaste mouvement évolutif que d’un style aux frontières fixes."
@@ -62,8 +60,8 @@
       "estimateNote": "Repère approximatif : les biographies situent le début de sa carrière musicale dans les années 1950, sans première prestation précisément établie. La fin correspond à son décès en 2013."
     },
     "artist:ildo-lobo": {
-      "description": "Chanteur capverdien connu pour ses interprétations de morna, notamment l’album « Nôs Morna » (1996), ainsi que pour son travail avec Os Tubarões.",
-      "estimateNote": "Début de carrière approximatif pour son activité avec Os Tubarões ; son album solo Nôs Morna (1996) est un jalon ultérieur, pas ses débuts. La fin correspond à son décès en 2004."
+      "description": "Chanteur capverdien et voix principale d’Os Tubarões. En 1996, il a enregistré Nôs Morna, un album solo entièrement consacré à la morna.",
+      "estimateNote": "Lobo a chanté avec África Show au début des années 1970 et a rejoint Os Tubarões en 1973. Ses premières prestations ne sont pas datées. La période s’achève à sa mort en 2004."
     },
     "artist:kraftwerk": {
       "description": "Groupe de musique électronique de Düsseldorf, ses disques dominés par les synthétiseurs influencent la synth-pop, le hip-hop et la techno de Détroit. Afrika Bambaataa et le Soulsonic Force reprennent des éléments de « Trans-Europe Express » et de « Numbers » dans « Planet Rock ».",
@@ -9772,7 +9770,7 @@
       "note": "Caribbean Beat décrit Montano comme une vedette du soca, puis comme la plus grande superstar du genre, ce qui étaye son rôle représentatif."
     },
     "key:calypso-rose-soca": {
-      "note": "Caribbean Beat présente Calypso Rose comme une figure du calypso qui a rejoint le soca et cite son enregistrement de 1977, « Give More Tempo ». Cela étaye son rôle représentatif aux débuts du soca, même si l’article consulté ne documente pas d’influence directe sur les artistes ultérieurs."
+      "note": "Calypso Rose a abordé la soca dès les premières années du genre avec « Give More Tempo » (1977). Elle a ensuite enregistré avec le chanteur de soca Machel Montano."
     },
     "lineage:biwa-pipa": {
       "note": "Le biwa japonais est issu d’une forme ancienne du pipa chinois ; il se joue toujours avec un large plectre."

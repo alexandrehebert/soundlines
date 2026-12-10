@@ -2,15 +2,13 @@
 
 Graph ID `key:ildo-lobo-morna`
 
-**Review status** · Source checked (2026-11-12)
+**Review status** · Source checked (2026-12-10)
 
 **Relationship** · key_artist_of · medium
 
 ## Sources checked
-- [Wikipedia, Ildo Lobo](https://en.wikipedia.org/wiki/Ildo_Lobo) — MediaWiki API article describes Lobo as best known for his mornas.
-- [Wikipedia, Music of Cape Verde](https://en.wikipedia.org/wiki/Music_of_Cape_Verde) — MediaWiki API article lists Lobo among popular Morna musicians.
-- [World Music Central, Ildo Lobo, Cape Verde's Greatest Male Singer Passed Away](https://web.archive.org/web/20080517202804/http://www.worldmusiccentral.org/article.php/2004103107424374) — specialist source URL found in the Wikipedia API references; the host was not directly accessible here.
-- [MusicBrainz, Ildo Lobo](https://musicbrainz.org/artist/971841d4-58c6-4010-9937-4e790dfba7f8) — API record confirms his identity and the 1996 release Nôs Morna.
+- [World Music Central, Artist Profiles: Ildo Lobo](https://worldmusiccentral.org/artist-profiles-ildo-lobo/) — describes his place in Cabo Verdean music, the morna repertoire of Os Tubarões, and his all-morna solo album.
+- [Cabo Verde & a Música, Ildo Lobo](https://www.caboverdeamusica.online/ildo-lobo/) — details his interpretations of Cabo Verdean composers and identifies Nôs Morna as a solo album devoted to morna.
 
 ## Assessment
-The biographical and music-catalog sources connect Lobo directly with Morna; the specialist profile supports representative status. The relationship is medium confidence because the available independent coverage is limited.
+The specialist and museum biographies support the representative relationship through Lobo’s work with Os Tubarões and his solo recordings.

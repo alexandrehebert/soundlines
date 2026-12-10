@@ -7,12 +7,10 @@
       "description": "Grupo del estado de Washington cuyo debut de 1987, Gluey Porch Treatments, contribuyó a establecer el sonido del sludge metal."
     },
     "artist:eyehategod": {
-      "description": "Grupo de sludge metal de Nueva Orleans cuyo álbum de 1993 Take As Needed For Pain ayudó a definir el género.",
-      "estimateNote": "La maqueta de 1989 sirve de referencia cronológica; no representa un inicio de carrera verificado."
+      "description": "Grupo de sludge metal de Nueva Orleans cuyo álbum de 1993 Take As Needed For Pain ayudó a definir el género."
     },
     "artist:iron-monkey": {
-      "description": "Grupo de sludge metal de Nottingham cuyo álbum de 1998 Our Problem ayudó a definir el sludge británico.",
-      "estimateNote": "El álbum de 1998 sirve de referencia cronológica; no representa un inicio de carrera verificado."
+      "description": "Banda de Nottingham que contribuyó a definir el sludge metal británico con su álbum Our Problem (1998). Se separó en 1999 y regresó en 2017 con una nueva formación."
     },
     "artist:13th-floor-elevators": {
       "description": "Grupo de rock psicodélico de Austin, Texas, formado en 1965 en torno a Roky Erickson, Tommy Hall y Stacy Sutherland; la jarra amplificada de Hall y la voz de Erickson ayudaron a definir su sonido. La banda se disolvió en 1969."
@@ -272,8 +270,8 @@
       "estimateNote": "Referencia aproximada: las biografías sitúan el inicio de su carrera musical en la década de 1950, sin documentar la primera actuación exacta. El final corresponde a su muerte en 2013."
     },
     "artist:ildo-lobo": {
-      "description": "Cantante caboverdiano conocido por sus interpretaciones de morna, incluido el álbum «Nôs Morna» (1996), y por su trabajo con Os Tubarões.",
-      "estimateNote": "Inicio aproximado de su carrera como vocalista de Os Tubarões; su álbum en solitario Nôs Morna (1996) es un hito posterior documentado, no su debut. El final corresponde a su muerte en 2004."
+      "description": "Cantante caboverdiano y voz principal de Os Tubarões. En 1996 grabó Nôs Morna, un álbum en solitario dedicado por completo a la morna.",
+      "estimateNote": "Lobo cantó con África Show a principios de la década de 1970 y se incorporó a Os Tubarões en 1973. Se desconoce la fecha de sus primeras actuaciones. El último año corresponde al de su muerte, en 2004."
     },
     "artist:charlie-parker": {
       "description": "Saxofonista alto que se formó en la escena de Kansas City y se convirtió en uno de los artífices del bebop en Nueva York, donde trabajó con músicos como Dizzy Gillespie."
@@ -9723,7 +9721,7 @@
       "note": "Caribbean Beat describe a Montano como una estrella del soca y después como la mayor superestrella del género, lo que respalda su papel representativo."
     },
     "key:calypso-rose-soca": {
-      "note": "Caribbean Beat presenta a Calypso Rose como una figura emblemática del calipso que se incorporó al soca y cita su grabación de 1977, «Give More Tempo». Esto respalda su papel representativo en los inicios del soca, aunque el artículo consultado no documenta una influencia directa en artistas posteriores."
+      "note": "Calypso Rose se sumó a la soca en sus primeros años con “Give More Tempo” (1977). Más adelante grabó con el cantante de soca Machel Montano."
     },
     "lineage:biwa-pipa": {
       "note": "El biwa japonés deriva de una forma temprana de la pipa china y conserva el uso de un plectro ancho."

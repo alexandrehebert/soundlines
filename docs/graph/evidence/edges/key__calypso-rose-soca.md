@@ -2,15 +2,16 @@
 
 Graph ID `key:calypso-rose-soca`
 
-**Review status** · Source checked (2026-11-12)
+**Review status** · Source checked (2026-12-10)
 
-**Relationship** · key_artist_of · low
+**Relationship** · key_artist_of · medium
 
 ## Sources checked
-- [Caribbean Beat, “Soca gold”](https://www.caribbean-beat.com/issue-174/soca-gold-backstory) — calls Calypso Rose one of the calypso icons who “jumped on board the soca train” and identifies her 1977 recording “Give More Tempo” among the early Soca recordings discussed.
+- [Caribbean Beat, Soca gold](https://www.caribbean-beat.com/issue-174/soca-gold-backstory) — identifies Calypso Rose’s “Give More Tempo” (1977) as an early soca recording.
+- [Trinidad Guardian, Music legend Calypso Rose talks life, legacy and staying young at 86](https://production.guardian.co.tt/article/music-legend-calypso-rose-talks-life-legacy-and-staying-young-at-86-6.2.2680289.01a0474108) — describes her as a soca pioneer and documents collaborations with Machel Montano.
 
 ## Assessment
-The article supports Calypso Rose’s early participation and representative place in Soca. It does not document a direct influence on later performers or on the style’s sound, so the relationship is retained only as a low-confidence editorial classification; no specific influence is claimed.
+Independent coverage documents her work in early soca and her continuing collaboration with a later generation of performers. This supports a representative role at medium confidence.
 
 ## Remaining uncertainty
-The source establishes an early Soca recording and participation but does not detail the extent of Rose’s influence within the genre.
+The extent of her influence on individual artists remains undocumented in these sources.

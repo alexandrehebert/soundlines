@@ -2,14 +2,13 @@
 
 Graph ID `key:cesaria-evora-morna`
 
-**Review status** · Source checked (2026-11-12)
+**Review status** · Source checked (2026-12-10)
 
 **Relationship** · key_artist_of · medium
 
 ## Sources checked
-- [Wikipedia, Morna (music)](https://en.wikipedia.org/wiki/Morna_(music)) — MediaWiki API article identifies Évora as the best internationally known Morna singer.
-- [BBC News, Singer Cesaria Evora dies at the age of 70](https://www.bbc.co.uk/news/entertainment-arts-16232543) — obituary URL found in the Wikipedia API references; the host was not directly accessible here.
-- [MusicBrainz, Cesária Évora](https://musicbrainz.org/artist/ceafdf2f-bc18-4b99-8c71-d1834b0065c3) — API record corroborates the artist identity and Morna-tagged catalog.
+- [BBC News, Singer Cesaria Evora dies at the age of 70](https://www.bbc.co.uk/news/entertainment-arts-16232543) — identifies Évora as a leading morna singer and describes her international career.
+- [NPR Music, Shocking Omissions: Cesária Évora’s ‘Cesária’](https://www.nprillinois.org/2017-11-08/shocking-omissions-cesaria-evoras-cesaria) — discusses the role of her recordings in extending morna's international reach.
 
 ## Assessment
-The source set describes Évora as a leading international Morna singer, supporting a representative key-artist relationship rather than mere popularity.
+Both sources support Évora’s representative role through her interpretations of morna and the international circulation of her recordings.

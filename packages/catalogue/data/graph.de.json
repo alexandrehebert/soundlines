@@ -7,12 +7,10 @@
       "description": "Band aus dem Bundesstaat Washington, deren Debütalbum Gluey Porch Treatments von 1987 den Klang des Sludge Metal mitprägte."
     },
     "artist:eyehategod": {
-      "description": "Sludge-Metal-Band aus New Orleans, deren Album Take As Needed For Pain von 1993 das Genre mitprägte.",
-      "estimateNote": "Das Demo von 1989 dient als zeitlicher Anker; es ist kein belegter Karrierebeginn."
+      "description": "Sludge-Metal-Band aus New Orleans, deren Album Take As Needed For Pain von 1993 das Genre mitprägte."
     },
     "artist:iron-monkey": {
-      "description": "Sludge-Metal-Band aus Nottingham, deren Album Our Problem von 1998 den britischen Sludge mitprägte.",
-      "estimateNote": "Das Album von 1998 dient als zeitlicher Anker; es ist kein belegter Karrierebeginn."
+      "description": "Die Band aus Nottingham prägte mit ihrem Album Our Problem (1998) den britischen Sludge Metal. Sie löste sich 1999 auf und kehrte 2017 in neuer Besetzung zurück."
     },
     "artist:13th-floor-elevators": {
       "description": "1965 in Austin, Texas, um Roky Erickson, Tommy Hall und Stacy Sutherland gegründete Psychedelic-Rock-Band; Halls verstärkter Krug und Ericksons Gesang prägten ihren Klang. Die Band löste sich 1969 auf."
@@ -272,8 +270,8 @@
       "estimateNote": "Grober Anhaltspunkt: Biografien verorten den Beginn seiner Musikkarriere in den 1950er-Jahren, ohne einen genauen ersten Auftritt zu belegen. Das Ende entspricht seinem Tod 2013."
     },
     "artist:ildo-lobo": {
-      "description": "Kapverdischer Sänger, bekannt für seine Morna-Auftritte, darunter das Album „Nôs Morna“ (1996), und für seine Arbeit mit Os Tubarões.",
-      "estimateNote": "Grober Karrierebeginn für seine Arbeit als Sänger bei Os Tubarões; sein Soloalbum Nôs Morna (1996) ist ein späterer belegter Meilenstein, nicht sein Debüt. Das Ende entspricht seinem Tod 2004."
+      "description": "Der kapverdische Sänger war Frontmann von Os Tubarões. 1996 nahm er Nôs Morna auf, ein Soloalbum, das ganz der Morna gewidmet ist.",
+      "estimateNote": "Lobo sang Anfang der 1970er-Jahre bei África Show und stieß 1973 zu Os Tubarões. Seine ersten Auftritte sind undatiert. Der Endpunkt entspricht seinem Todesjahr 2004."
     },
     "artist:charlie-parker": {
       "description": "Altsaxophonist, der in Kansas City seine Anfänge hatte und in New York zu den Wegbereitern des Bebop gehörte. Er arbeitete dort unter anderem mit Dizzy Gillespie."
@@ -9718,7 +9716,7 @@
       "note": "Caribbean Beat beschreibt Montano als Soca-Star und später als größten Superstar des Genres; das stützt seine repräsentative Bedeutung."
     },
     "key:calypso-rose-soca": {
-      "note": "Caribbean Beat bezeichnet Calypso Rose als Calypso-Ikone, die sich Soca anschloss, und nennt ihre Aufnahme „Give More Tempo“ von 1977. Das stützt ihre repräsentative Rolle in der frühen Soca-Entwicklung, auch wenn der geprüfte Artikel keinen direkten Einfluss auf spätere Künstler dokumentiert."
+      "note": "Calypso Rose griff Soca schon in dessen Anfangsjahren mit „Give More Tempo“ (1977) auf. Später nahm sie mit dem Soca-Sänger Machel Montano auf."
     },
     "lineage:biwa-pipa": {
       "note": "Die japanische Biwa ging aus einer frühen Form der chinesischen Pipa hervor. Sie wird weiterhin mit einem breiten Plektrum gespielt."

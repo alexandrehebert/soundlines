@@ -2967,7 +2967,7 @@
 {"url": "https://staxmuseum.org/little-richard-1932-2020/", "attempts": [], "status": "direct", "reviewAttempts": [{"date": "2026-11-04", "method": "web", "status": "direct"}]}
 {"url": "https://littlerichard.com/", "attempts": [], "status": "homepage-only", "reviewAttempts": [{"date": "2026-11-04", "method": "web", "status": "homepage-only"}]}
 {"url": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579332157", "attempts": [], "status": "direct", "reviewAttempts": [{"date": "2026-11-04", "method": "web", "status": "direct"}]}
-{"url": "https://www.nalis.gov.tt/resources/tt-content-guide/calypso/", "attempts": [], "status": "direct", "reviewAttempts": [{"date": "2026-11-04", "method": "web", "status": "direct"}]}
+{"url":"https://www.nalis.gov.tt/resources/tt-content-guide/calypso/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-11-04","method":"web","status":"direct"},{"date":"2026-12-10","method":"http","status":"direct","http":200}]}
 {"url": "https://library2.nalis.gov.tt/gsdl/cgi-bin/library.cgi?a=d&c=placesof&cl=CL2.4.18&d=HASH0132b23e81ce91198ebbd62b&e=d-01000-00---off-0placesof--00-1----01-10-00---0---0direct-10----4-------0-1l--11-en-50---20-help---00-3-1-00-00--4--0--0-0-11-10-0utfZz-8-00", "attempts": [], "status": "direct", "reviewAttempts": [{"date": "2026-11-04", "method": "web", "status": "direct"}]}
 {"url": "https://www.cultura.gob.mx/regiones_de_mexico/sur/detalle.php?act=195459", "attempts": [], "status": "direct", "reviewAttempts": [{"date": "2026-11-04", "method": "web", "status": "direct"}]}
 {"url": "https://losangelesazules.com.mx/bio/", "attempts": [], "status": "direct", "reviewAttempts": [{"date": "2026-11-04", "method": "web", "status": "direct"}]}
@@ -4367,3 +4367,27 @@
 {"url":"https://support.apple.com/en-euro/guide/logicpro/lgsife418277/mac","status":"rate-limited","attempts":[],"reviewAttempts":[{"date":"2026-11-13","method":"web","status":"rate-limited"}]}
 {"url":"https://omeka-s.grinnell.edu/s/MusicalInstruments/item/8038","status":"forbidden","attempts":[],"reviewAttempts":[{"date":"2026-11-13","method":"web","status":"forbidden"}]}
 {"url":"https://collectionsdumusee.philharmoniedeparis.fr/histoires-d-instruments-le-saxophone.aspx?_lg=fr-FR","status":"timeout","attempts":[],"reviewAttempts":[{"date":"2026-11-13","method":"web","status":"timeout"}]}
+{"url":"https://daily.redbullmusicacademy.com/2016/06/ras-shorty-i-the-soul-of-calypso/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.caribbean-beat.com/issue-174/soca-gold-backstory","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"http","status":"direct","http":200}]}
+{"url":"https://www.caribbean-beat.com/issue-98/machel-montano-man-mission","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"http","status":"direct","http":200}]}
+{"url":"https://machelmontano.com/biography/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://production.guardian.co.tt/article/music-legend-calypso-rose-talks-life-legacy-and-staying-young-at-86-6.2.2680289.01a0474108","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.bbc.co.uk/news/entertainment-arts-16232543","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.nprillinois.org/2017-11-08/shocking-omissions-cesaria-evoras-cesaria","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://eng.caboverdeamusica.online/bana/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.publico.pt/cultura/noticia/morre-bana-o-rei-da-morna-de-cabo-verde-1600140","attempts":[],"status":"forbidden","reviewAttempts":[{"date":"2026-12-10","method":"http","status":"forbidden","http":403}]}
+{"url":"https://eng.caboverdeamusica.online/chronology-19th-century/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://eng.caboverdeamusica.online/morna/","attempts":[],"status":"access-rejected","reviewAttempts":[{"date":"2026-12-10","method":"http","status":"access-rejected","http":406}]}
+{"url":"https://ich.unesco.org/doc/src/40562.pdf#page=4","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.caboverdeamusica.online/ildo-lobo/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://worldmusiccentral.org/artist-profiles-ildo-lobo/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://web.archive.org/web/20080517202804/http://www.worldmusiccentral.org/article.php/2004103107424374","attempts":[],"status":"access-failed","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"access-failed"}]}
+{"url":"https://daily.bandcamp.com/lists/sludge-metal-list","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://blabbermouth.net/news/eyehategod-new-audio-interview-with-brian-patton","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.loudersound.com/features/can-iron-monkeys-return-live-up-to-their-legacy","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.kerrang.com/13-essential-sludge-records/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.kerrang.com/iron-monkey-new-album-9-13-doom-sludge/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.loudersound.com/features/beginners-guide-to-sludge-metal","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://thequietus.com/quietus-reviews/metal/nola-metal-eyehategod-down-crowbar/","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.loc.gov/exhibits/jazz-singers/online-exhibition.html#obj013","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}
+{"url":"https://www.latimes.com/local/obituaries/la-me-frank-sinatra-19980516-20160511-snap-story.html","attempts":[],"status":"direct","reviewAttempts":[{"date":"2026-12-10","method":"web","status":"direct"}]}

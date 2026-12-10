@@ -3,15 +3,14 @@
 Graph ID `artist:bana`
 
 **Review status** · Reviewed — identity, Morna association and broad career envelope checked
-**Reviewed** · 2026-11-12
+**Reviewed** · 2026-12-10
 
 ## Sources checked
-- [Público, A morna e a alma de Cabo Verde perderam o seu gigante](https://www.publico.pt/cultura/noticia/morre-bana-o-rei-da-morna-de-cabo-verde-1600140) — article and URL identified in the Wikipedia API references; the host was not directly accessible here.
-- [Wikipedia, Bana (singer)](https://en.wikipedia.org/wiki/Bana_(singer)) — MediaWiki API article identifies him as a Morna performer and describes his 1950s career context.
-- [MusicBrainz, Bana](https://musicbrainz.org/artist/8589ab83-e07b-45a7-bd9f-0ea9547a312c) — API record confirms the artist identity and lifespan.
+- [Cabo Verde & Its Music, Bana](https://eng.caboverdeamusica.online/bana/) — documents mid-1950s performances in Mindelo, paid engagements in Dakar after his 1959 move, his morna recordings, and his 2013 death.
+- [NPR Music, Shocking Omissions: Cesária Évora’s ‘Cesária’](https://www.nprillinois.org/2017-11-08/shocking-omissions-cesaria-evoras-cesaria) — identifies Bana by his “King of Morna” nickname and describes his work bringing the music to wider audiences.
 
 ## Assessment
-The Wikipedia API article describes Bana as the King of Morna; the linked Público article provides press context, and MusicBrainz confirms the artist identity. The 1950s career start is a broad estimate; 2013 is the end of his career. No prominence phases are inferred.
+The museum and NPR support the description and his role in morna. The museum’s account of singing in Mindelo and Dakar supports the broad 1950s start. His death in 2013 anchors the end.
 
 ## Remaining uncertainty
-The exact year of his first professional performances is not established.
+The exact year of his first professional performances remains uncertain. The previously cited [Público obituary](https://www.publico.pt/cultura/noticia/morre-bana-o-rei-da-morna-de-cabo-verde-1600140) returned HTTP 403 during this review.

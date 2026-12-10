@@ -3,15 +3,14 @@
 Graph ID `artist:cesaria-evora`
 
 **Review status** · Reviewed — identity, Morna association and broad career envelope checked
-**Reviewed** · 2026-11-12
+**Reviewed** · 2026-12-10
 
 ## Sources checked
-- [Wikipedia, Cesária Évora](https://en.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora) — MediaWiki API article identifies her as a singer of Morna and describes her as the Queen of Morna.
-- [BBC News, Singer Cesaria Evora dies at the age of 70](https://www.bbc.co.uk/news/entertainment-arts-16232543) — obituary URL discovered in the Wikipedia API references; the host was not directly accessible here.
-- [MusicBrainz, Cesária Évora](https://musicbrainz.org/artist/ceafdf2f-bc18-4b99-8c71-d1834b0065c3) — API record confirms the artist identity and records Morna tags; tags are corroborative, not the basis for representative status.
+- [BBC News, Singer Cesaria Evora dies at the age of 70](https://www.bbc.co.uk/news/entertainment-arts-16232543) — traces her career from the bars of Mindelo to international tours, identifies her as a leading morna singer, and dates her retirement and death to 2011.
+- [NPR Music, Shocking Omissions: Cesária Évora’s ‘Cesária’](https://www.nprillinois.org/2017-11-08/shocking-omissions-cesaria-evoras-cesaria) — reports her teenage performances, the “Queen of Morna” nickname, and the international reach of her morna recordings.
 
 ## Assessment
-The article’s account supports the key-artist relationship. The 1950s career start is a broad estimate from her reported first singing at sixteen; 2011 is the end of her career. No prominence phases are inferred.
+The BBC and NPR support the description and key-artist relationship. Her documented teenage performances support the 1950s estimate. She retired and died in 2011.
 
 ## Remaining uncertainty
 The exact year of her first performances is not established.
