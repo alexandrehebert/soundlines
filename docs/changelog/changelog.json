@@ -2,6 +2,50 @@
   "version": 4,
   "entries": [
     {
+      "commit": "4a7b44b6b9cf32add3225b6ce3ff13ac8948b6e4",
+      "parent": "baabfc4c0bb5d8616c44d59e3c0aac52b0fdff73",
+      "date": "2026-12-10T11:52:35-05:00",
+      "subject": "Automatically sync the graph source access record",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/DATA.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/source-access.json"
+            },
+            {
+              "status": "M",
+              "path": "scripts/graph/blockedSources.mjs"
+            },
+            {
+              "status": "A",
+              "path": "scripts/graph/syncSourceAccess.mjs"
+            },
+            {
+              "status": "A",
+              "path": "scripts/graph/syncSourceAccess.test.ts"
+            }
+          ]
+        },
+        {
+          "category": "workflow",
+          "files": [
+            {
+              "status": "M",
+              "path": ".github/workflows/graph-blocked-sources.yml"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "commit": "f53c47c2e71113baec4751a58cf6385c1b614c4d",
       "parent": "6f3851c65b5407aa67de81f65492e97ad0d9cce1",
       "date": "2026-12-10T11:02:52-05:00",
