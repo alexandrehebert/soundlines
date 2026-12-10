@@ -167,7 +167,7 @@ export async function reviewBlockedSources({ api, repo, server, runId = '', now 
           `<!-- graph-blocked-source: ${host} -->`,
           `GitHub Copilot reported a firewall block for \`${host}\` while working on a graph contribution.`,
           `[See the original warning](${link}) for the requested address and context.`,
-          'If approved, apply the narrowest trusted rule in the repository’s Copilot internet access settings. If you decide to keep this source blocked, document why here and apply the `graph:source-denied` label. Close this issue once you’ve recorded your decision.',
+          'If approved, add the narrowest trusted rule in Copilot’s internet access settings. This issue closes automatically when a domain rule covers the hostname. For a path-specific approval, close it after checking the original warning. If you decide to keep the source blocked, document why here, apply the `graph:source-denied` label, and close the issue.',
         ].join('\n\n'),
       },
     })

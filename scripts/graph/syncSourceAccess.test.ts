@@ -57,14 +57,41 @@ describe('graph source access sync', () => {
       throw new Error(`Unexpected request: ${route}`)
     })
     const input = { api, settingsApi, branch: 'main', now }
-    expect(await syncSourceAccess(input)).toBe(true)
+    expect(await syncSourceAccess(input)).toEqual({ recordChanged: true, closed: [] })
     expect(api).toHaveBeenCalledWith(path, {
       method: 'PUT',
       body: { message: 'docs: sync graph source access', branch: 'main', sha: 'file-sha', content },
     })
     expect(JSON.parse(Buffer.from(content, 'base64').toString('utf8')).updated_on).toBe('2026-12-11')
-    expect(await syncSourceAccess({ ...input, now: new Date('2026-12-12') })).toBe(false)
+    expect(await syncSourceAccess({ ...input, now: new Date('2026-12-12') }))
+      .toEqual({ recordChanged: false, closed: [] })
     expect(api.mock.calls.filter(([route]) => route === path)).toHaveLength(1)
+  })
+
+  it.each([true, false])('only closes matching open issues with live settings available (%s)', async (available) => {
+    const reviewIssue = (number: number, host: string, state = 'open', login = 'github-actions[bot]') => ({
+      number, state, user: { login }, labels: [], body: `<!-- graph-blocked-source: ${host} -->`,
+    })
+    const issues = [
+      reviewIssue(15, 'news.archive.example'),
+      reviewIssue(16, 'path.example'),
+      reviewIssue(17, 'news.archive.example', 'closed'),
+      reviewIssue(18, 'news.archive.example', 'open', 'user'),
+    ]
+    const cached = reconcileSourceAccess(record, configuration, [])
+    const api = vi.fn(async (route: string, options?: { method?: string; body?: object }) => {
+      if (route === 'labels/graph%3Asource-denied') return { name: 'graph:source-denied' }
+      if (route === 'issues?state=all&labels=graph%3Ablocked-source&per_page=100&page=1') return issues
+      if (route === `${path}?ref=main`) return { content: Buffer.from(JSON.stringify(cached)).toString('base64') }
+      if (route === 'issues/15' && options?.method === 'PATCH') return { state: 'closed' }
+      throw new Error(`Unexpected request: ${route}`)
+    })
+    const readSettings = async () => available ? configuration : null
+    expect(await syncSourceAccess({ api, settingsApi: readSettings, branch: 'main', now }))
+      .toEqual({ recordChanged: false, closed: available ? [15] : [] })
+    expect(api.mock.calls.filter(([, options]) => options?.method === 'PATCH')).toEqual(available ? [[
+      'issues/15', { method: 'PATCH', body: { state: 'closed', state_reason: 'completed' } },
+    ]] : [])
   })
 
   it('keeps the previous allowlist when settings access is unavailable', () => {

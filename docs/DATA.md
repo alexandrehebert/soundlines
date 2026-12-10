@@ -138,18 +138,20 @@ allowlist rules there if needed.
 To enable live allowlist sync, set the repository Actions secret `COPILOT_FIREWALL_READ_TOKEN`
 to a fine-grained token scoped to this repository with **Copilot agent settings: Read**.
 If GitHub denies settings access, the workflow logs a warning, keeps its last allowlist, and
-continues updating observed blocks and deny decisions from issues.
+continues updating observed blocks and deny decisions from issues. Automatic closure resumes
+when the workflow can read the live settings again.
 
 The [Graph blocked sources workflow](../.github/workflows/graph-blocked-sources.yml) checks the
 past seven days of completed Copilot Actions runs daily. It uses the Copilot-linked graph issue
 to identify graph work, then checks the job logs, PR body, and Copilot comments for firewall
 warnings. Each new hostname gets one issue labeled `graph:blocked-source` with a link to the
-original warning. The issue stores the hostname only. Open the warning for the exact address
+original warning. Each issue uses the `[Source]` title prefix. Open the warning for the exact address
 and command, and check whether it is a source you want to allow.
 
 If you approve a source, add the narrowest trusted rule in Copilot's internet access settings.
-Close the review issue once you have decided. Closing it records your decision for that hostname
-and repeat blocks do not reopen it. You can run the workflow from **Actions > Graph blocked
+The workflow closes the issue as completed when a live domain rule covers its hostname.
+Review and close path-specific approvals and decisions to keep a source blocked in GitHub.
+Repeat blocks do not reopen closed issues. You can run the workflow from **Actions > Graph blocked
 sources > Run workflow** with a specific Copilot Actions run ID to check an older run. If the
 job logs have expired or are unavailable, the workflow can still read warnings preserved on the PR.
 

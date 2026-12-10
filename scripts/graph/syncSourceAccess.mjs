@@ -62,19 +62,33 @@ export async function syncSourceAccess({ api, settingsApi, branch, now = new Dat
   const file = await api(`${recordPath}?ref=${encodeURIComponent(branch)}`)
   const original = JSON.parse(Buffer.from(file.content, 'base64').toString('utf8'))
   const updated = reconcileSourceAccess(original, configuration, issues)
-  if (JSON.stringify(original) === JSON.stringify(updated)) return false
+  const recordChanged = JSON.stringify(original) !== JSON.stringify(updated)
+  if (recordChanged) {
+    updated.updated_on = now.toISOString().slice(0, 10)
+    await api(recordPath, {
+      method: 'PUT',
+      body: {
+        message: 'docs: sync graph source access',
+        branch,
+        sha: file.sha,
+        content: Buffer.from(`${JSON.stringify(updated, null, 2)}\n`).toString('base64'),
+      },
+    })
+  }
 
-  updated.updated_on = now.toISOString().slice(0, 10)
-  await api(recordPath, {
-    method: 'PUT',
-    body: {
-      message: 'docs: sync graph source access',
-      branch,
-      sha: file.sha,
-      content: Buffer.from(`${JSON.stringify(updated, null, 2)}\n`).toString('base64'),
-    },
-  })
-  return true
+  const closed = []
+  if (configuration) {
+    const allowlisted = new Set(updated.observed_blocks_now_allowlisted)
+    for (const { host, issue } of issues) {
+      if (issue.state !== 'open' || !allowlisted.has(host)) continue
+      await api(`issues/${issue.number}`, {
+        method: 'PATCH',
+        body: { state: 'closed', state_reason: 'completed' },
+      })
+      closed.push(issue.number)
+    }
+  }
+  return { recordChanged, closed }
 }
 
 if (import.meta.main) {
@@ -83,10 +97,11 @@ if (import.meta.main) {
     throw new Error('Run this script from GitHub Actions with the built-in token and default branch.')
   }
   const base = `${GITHUB_API_URL}/repos/${GITHUB_REPOSITORY}`
-  const updated = await syncSourceAccess({
+  const { recordChanged, closed } = await syncSourceAccess({
     api: githubApi(base, GH_TOKEN),
     settingsApi: githubApi(base, COPILOT_FIREWALL_READ_TOKEN || GH_TOKEN),
     branch: DEFAULT_BRANCH,
   })
-  console.log(updated ? 'Updated graph source access.' : 'Graph source access is unchanged.')
+  console.log(recordChanged ? 'Updated graph source access.' : 'Graph source access is unchanged.')
+  console.log(`Closed ${closed.length} allowlisted source issue(s).`)
 }
