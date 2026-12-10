@@ -61,16 +61,31 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm changelog
       - name: Commit generated history
         run: |
-          git add -- CHANGELOG.md docs/changelog/changelog.json apps/web/public/open-data-changelog.json
-          if git diff --cached --quiet; then
-            echo "Changelog is already current."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "docs: update generated changelog" \
-            -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
-          git push origin HEAD:main
+          git fetch origin main
+          for attempt in 1 2 3; do
+            git switch --detach FETCH_HEAD
+            base=$(git rev-parse HEAD)
+            pnpm changelog
+            git add -- CHANGELOG.md docs/changelog/changelog.json apps/web/public/open-data-changelog.json
+            if git diff --cached --quiet; then
+              echo "Changelog is already current."
+              exit 0
+            fi
+            git commit -m "docs: update generated changelog" \
+              -m "Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            git fetch origin main
+            if [ "$(git rev-parse FETCH_HEAD)" = "$base" ]; then
+              exit 1
+            fi
+            echo "Main advanced during attempt $attempt."
+          done
+          echo "Main advanced before the changelog could be pushed after three attempts."
+          exit 1

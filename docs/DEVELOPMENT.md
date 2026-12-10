@@ -231,6 +231,8 @@ changes; the generated-only follow-up commit does not create another entry.
 
 The [Changelog workflow](../.github/workflows/changelog.yml) tests the generator
 and commits refreshed files on every `main` push, or a manual run on `main`.
+If `main` advances before the generated commit lands, the workflow fetches the
+new tip and regenerates the files, with up to three push attempts.
 Only its persistence job has write permission; pull requests run read-only
 checks. Repository rules must permit `github-actions[bot]` to push these
 generated-only commits to `main`; otherwise the push fails visibly and a
