@@ -12,6 +12,13 @@ Graph summaries count added, updated and removed entities; follow the commit lin
 The [full JSON audit](./docs/changelog/changelog.json) records every changed file, its Git status and all changed graph entity IDs.
 Preview/loop entries document committed assets and production records, not untracked raw renders or listening approval.
 
+## 2026-12-09 — Retry changelog publication when main advances
+
+[cdfb1e07](https://github.com/alexandrehebert/soundlines/commit/cdfb1e07baa0c70025217075e45f0dc23961e79f)
+
+- workflow: 1 changed file
+- docs: 1 changed file
+
 ## 2026-12-09 — Keep mobile timeline search field in place on open
 
 [22f492b1](https://github.com/alexandrehebert/soundlines/commit/22f492b168c92622c3a9487e826e17a7461dfe69)

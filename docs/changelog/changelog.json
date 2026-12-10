@@ -2,6 +2,34 @@
   "version": 4,
   "entries": [
     {
+      "commit": "cdfb1e07baa0c70025217075e45f0dc23961e79f",
+      "parent": "e7353612469f9a0c478ae6ec965c0bb79b46fad9",
+      "date": "2026-12-09T22:09:14-05:00",
+      "subject": "Retry changelog publication when main advances",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "workflow",
+          "files": [
+            {
+              "status": "M",
+              "path": ".github/workflows/changelog.yml"
+            }
+          ]
+        },
+        {
+          "category": "docs",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/DEVELOPMENT.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "commit": "22f492b168c92622c3a9487e826e17a7461dfe69",
       "parent": "d9779231ea213e4cd56d53b72cc454111e08a4ec",
       "date": "2026-12-09T22:06:25-05:00",
