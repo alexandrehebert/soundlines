@@ -161,7 +161,7 @@ export async function reviewBlockedSources({ api, repo, server, runId = '', now 
     if (recorded.has(host)) continue
     const issue = await api('issues', {
       body: {
-        title: `Graph source blocked: ${host}`.slice(0, 256),
+        title: `[Source] Review blocked host ${host}`.slice(0, 256),
         labels: [blockedSourceLabel],
         body: [
           `<!-- graph-blocked-source: ${host} -->`,

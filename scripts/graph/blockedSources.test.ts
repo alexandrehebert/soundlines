@@ -74,9 +74,9 @@ describe('Copilot source review', () => {
     expect(await reviewBlockedSources(input)).toHaveLength(3)
     const issues = api.mock.calls.filter(([path]) => path === 'issues').map(([, options]) => options?.body)
     expect(issues.map((issue) => issue?.title)).toEqual([
-      'Graph source blocked: research.example',
-      'Graph source blocked: journals.example',
-      'Graph source blocked: archive.example',
+      '[Source] Review blocked host research.example',
+      '[Source] Review blocked host journals.example',
+      '[Source] Review blocked host archive.example',
     ])
     expect(issues[1]?.body).toContain('/pull/12#issuecomment-26')
     expect(issues[2]?.body).toContain('/actions/runs/42/job/33')
