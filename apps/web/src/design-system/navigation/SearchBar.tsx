@@ -10,7 +10,7 @@ import { DEFAULT_LOCALE, type Locale } from '../../i18n/routing.ts'
 import { graphLabels } from '../../i18n/graphLabels.ts'
 import { englishGraph } from '@soundlines/catalogue/translateGraph'
 import { InstrumentIcon } from '../explorer/InstrumentIcon.tsx'
-import { sheetMotion } from '@soundlines/ui-web/sheetMotion'
+import { sheetSpring } from '@soundlines/ui-web/sheetMotion'
 import { SheetHeader } from '@soundlines/ui-web/SheetHeader'
 import { afterClosingHistoryPanel, usePanelHistory } from '@soundlines/ui-web/usePanelHistory'
 import { useSheetDrag } from '@soundlines/ui-web/useSheetDrag'
@@ -55,7 +55,7 @@ export function SearchBar({ fillWidth = false }: { fillWidth?: boolean }) {
 
   useEffect(() => {
     if (!mobileOpen) return
-    const frame = requestAnimationFrame(() => mobileInputRef.current?.focus())
+    const frame = requestAnimationFrame(() => mobileInputRef.current?.focus({ preventScroll: true }))
     return () => cancelAnimationFrame(frame)
   }, [mobileOpen])
 
@@ -197,7 +197,7 @@ export function SearchBar({ fillWidth = false }: { fillWidth?: boolean }) {
         )}
       </div>
       <BodyPortal>
-        <AnimatePresence onExitComplete={() => searchButtonRef.current?.focus()}>
+        <AnimatePresence onExitComplete={() => searchButtonRef.current?.focus({ preventScroll: true })}>
           {mobileOpen && (
             <motion.div
               className="fixed inset-0 z-50 flex h-dvh flex-col bg-slate-950 pb-[calc(env(safe-area-inset-bottom)+1rem)] pt-[env(safe-area-inset-top)] md:hidden"
@@ -206,7 +206,11 @@ export function SearchBar({ fillWidth = false }: { fillWidth?: boolean }) {
               aria-modal="true"
               aria-label={t('trigger')}
               onKeyDown={handleMobileDialogKeyDown}
-              {...sheetMotion(reduceMotion)}
+              // Keep the input in place when focus opens the mobile keyboard.
+              initial={reduceMotion ? false : { opacity: 0 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ y: '100%' }}
+              transition={reduceMotion ? { duration: 0 } : { opacity: { duration: 0.15 }, y: sheetSpring }}
             >
               <SheetHeader {...drag.handle} closeLabel={t('close')} onClose={closeMobileSearch} closeRef={mobileCloseRef}>
                 <h2 className="text-lg font-bold text-white">{t('title')}</h2>

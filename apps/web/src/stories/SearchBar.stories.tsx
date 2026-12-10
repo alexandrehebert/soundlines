@@ -182,8 +182,26 @@ export const KeyboardComposition: Story = {
 export const MobileSearch: Story = {
   globals: { viewport: { value: 'mobile2', isRotated: false } },
   play: async ({ canvasElement }) => {
-    await userEvent.click(within(canvasElement).getByRole('button', { name: 'Search music' }))
-    await waitFor(() => expect(within(canvasElement.ownerDocument.body).getByRole('dialog', { name: 'Search music' })).toBeVisible())
+    const document = canvasElement.ownerDocument
+    const search = within(document.body)
+    let topAtFocus: number | undefined
+    const recordFocus = (event: FocusEvent) => {
+      const field = event.target as HTMLElement
+      if (field.matches('[role="dialog"] input')) topAtFocus = field.getBoundingClientRect().top
+    }
+    document.addEventListener('focusin', recordFocus)
+    try {
+      await userEvent.click(within(canvasElement).getByRole('button', { name: 'Search music' }))
+      const dialog = await search.findByRole('dialog', { name: 'Search music' })
+      const field = within(dialog).getByRole('combobox', { name: 'Search music' })
+      await waitFor(() => expect(field).toHaveFocus())
+      await waitFor(() => expect(dialog).toBeVisible())
+      await waitFor(() => expect(dialog.getBoundingClientRect().top).toBeCloseTo(0))
+      expect(topAtFocus).toBeGreaterThanOrEqual(0)
+      expect(topAtFocus).toBeCloseTo(field.getBoundingClientRect().top)
+    } finally {
+      document.removeEventListener('focusin', recordFocus)
+    }
   },
 }
 
