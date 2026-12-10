@@ -11700,6 +11700,75 @@
       "phaseNote": "Editorial staging: late-1940s emergence of R&B vocal-harmony groups, a mid-1950s to early-1960s peak of doo-wop hits, then niche status as the style faded from the charts in the early 1960s. Boundaries are approximate and not a measured ranking."
     },
     {
+      "id": "genre:sludge-metal",
+      "type": "genre",
+      "name": "Sludge metal",
+      "addedOn": "2026-12-10",
+      "family": "metal",
+      "period": {
+        "start": 1980,
+        "end": null,
+        "precision": "decade"
+      },
+      "description": "A slow, heavy metal style that blends doom metal with hardcore punk. Emerging in the 1980s, it developed in scenes including Washington state and Louisiana.",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal",
+        "https://en.wikipedia.org/wiki/Sludge_metal"
+      ]
+    },
+    {
+      "id": "artist:melvins",
+      "type": "artist",
+      "name": "Melvins",
+      "addedOn": "2026-12-10",
+      "kind": "group",
+      "period": {
+        "start": 1983
+      },
+      "description": "Washington band whose 1987 debut Gluey Porch Treatments helped establish the sound of sludge metal.",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal",
+        "https://www.loudersound.com/features/a-beginner-s-guide-to-the-melvins"
+      ]
+    },
+    {
+      "id": "artist:eyehategod",
+      "type": "artist",
+      "name": "Eyehategod",
+      "addedOn": "2026-12-10",
+      "kind": "group",
+      "period": {
+        "start": 1989,
+        "precision": "circa",
+        "estimated": true,
+        "estimateNote": "The 1989 demo anchors the timeline; it is not a verified career start."
+      },
+      "description": "New Orleans sludge metal band whose 1993 album Take As Needed For Pain helped define the genre.",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal",
+        "https://www.loudersound.com/features/eyehategod-essential-albums-guide",
+        "https://pitchfork.com/reviews/albums/19381-eyehategod-eyehategod/"
+      ]
+    },
+    {
+      "id": "artist:iron-monkey",
+      "type": "artist",
+      "name": "Iron Monkey",
+      "addedOn": "2026-12-10",
+      "kind": "group",
+      "period": {
+        "start": 1998,
+        "precision": "circa",
+        "estimated": true,
+        "estimateNote": "The 1998 album anchors the timeline; it is not a verified career start."
+      },
+      "description": "Nottingham sludge metal band whose 1998 album Our Problem helped define British sludge.",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal",
+        "https://www.loudersound.com/features/the-10-essential-sludge-metal-albums"
+      ]
+    },
+    {
       "id": "genre:doom-metal",
       "type": "genre",
       "name": "Doom metal",
@@ -44916,6 +44985,56 @@
       "sources": [
         "https://www.allmusic.com/genre/doo-wop-ma0000002556",
         "https://timeline.carnegiehall.org/genres/rhythm-blues"
+      ]
+    },
+    {
+      "id": "lineage:sludge-metal-doom-metal",
+      "type": "fusion_of",
+      "from": "genre:sludge-metal",
+      "to": "genre:doom-metal",
+      "confidence": "medium",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal"
+      ]
+    },
+    {
+      "id": "lineage:sludge-metal-hardcore-punk",
+      "type": "fusion_of",
+      "from": "genre:sludge-metal",
+      "to": "genre:hardcore-punk",
+      "confidence": "medium",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal"
+      ]
+    },
+    {
+      "id": "key:melvins-sludge-metal",
+      "type": "key_artist_of",
+      "from": "artist:melvins",
+      "to": "genre:sludge-metal",
+      "confidence": "medium",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal"
+      ]
+    },
+    {
+      "id": "key:eyehategod-sludge-metal",
+      "type": "key_artist_of",
+      "from": "artist:eyehategod",
+      "to": "genre:sludge-metal",
+      "confidence": "medium",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal"
+      ]
+    },
+    {
+      "id": "key:iron-monkey-sludge-metal",
+      "type": "key_artist_of",
+      "from": "artist:iron-monkey",
+      "to": "genre:sludge-metal",
+      "confidence": "medium",
+      "sources": [
+        "https://www.loudersound.com/features/beginners-guide-to-sludge-metal"
       ]
     },
     {

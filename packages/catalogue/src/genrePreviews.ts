@@ -32,6 +32,7 @@ export const PENDING_GENRE_PREVIEWS: ReadonlySet<string> = new Set<string>([
   'genre:schlager',
   'genre:sega',
   'genre:sertanejo',
+  'genre:sludge-metal',
   'genre:trot',
   'genre:vallenato',
   'genre:varietes-francaises',

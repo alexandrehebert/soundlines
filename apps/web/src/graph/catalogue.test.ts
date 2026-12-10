@@ -470,7 +470,7 @@ describe('graph.json integrity', () => {
         'noise-rock', 'gothic-rock', 'pop-punk', 'new-wave', 'hardcore-punk',
       ],
       metal: [
-        'heavy-metal', 'thrash-metal', 'death-metal', 'black-metal', 'doom-metal',
+        'heavy-metal', 'thrash-metal', 'death-metal', 'black-metal', 'doom-metal', 'sludge-metal',
         'nu-metal', 'metalcore', 'industrial-metal', 'power-metal', 'progressive-metal', 'melodic-death-metal',
       ],
       pop: ['pop', 'synth-pop', 'k-pop', 'j-pop', 'girl-groups', 'dance-pop', 'hyperpop', 'city-pop', 'schlager', 'opm', 'varietes-francaises', 'dangdut', 'filmi', 'punjabi-bhangra', 'cantopop', 'trot'],

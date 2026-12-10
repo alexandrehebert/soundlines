@@ -1,5 +1,19 @@
 {
   "nodes": {
+    "genre:sludge-metal": {
+      "description": "Ein langsamer, schwerer Metal-Stil, der Doom Metal und Hardcore Punk verbindet. Er entstand in den 1980er-Jahren und entwickelte sich unter anderem in Szenen im Bundesstaat Washington und in Louisiana."
+    },
+    "artist:melvins": {
+      "description": "Band aus dem Bundesstaat Washington, deren Debütalbum Gluey Porch Treatments von 1987 den Klang des Sludge Metal mitprägte."
+    },
+    "artist:eyehategod": {
+      "description": "Sludge-Metal-Band aus New Orleans, deren Album Take As Needed For Pain von 1993 das Genre mitprägte.",
+      "estimateNote": "Das Demo von 1989 dient als zeitlicher Anker; es ist kein belegter Karrierebeginn."
+    },
+    "artist:iron-monkey": {
+      "description": "Sludge-Metal-Band aus Nottingham, deren Album Our Problem von 1998 den britischen Sludge mitprägte.",
+      "estimateNote": "Das Album von 1998 dient als zeitlicher Anker; es ist kein belegter Karrierebeginn."
+    },
     "artist:13th-floor-elevators": {
       "description": "1965 in Austin, Texas, um Roky Erickson, Tommy Hall und Stacy Sutherland gegründete Psychedelic-Rock-Band; Halls verstärkter Krug und Ericksons Gesang prägten ihren Klang. Die Band löste sich 1969 auf."
     },
