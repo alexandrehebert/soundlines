@@ -2,6 +2,42 @@
   "version": 4,
   "entries": [
     {
+      "commit": "f53c47c2e71113baec4751a58cf6385c1b614c4d",
+      "parent": "6f3851c65b5407aa67de81f65492e97ad0d9cce1",
+      "date": "2026-12-10T11:02:52-05:00",
+      "subject": "Log blocked Copilot graph sources for review",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/DATA.md"
+            },
+            {
+              "status": "A",
+              "path": "scripts/graph/blockedSources.mjs"
+            },
+            {
+              "status": "A",
+              "path": "scripts/graph/blockedSources.test.ts"
+            }
+          ]
+        },
+        {
+          "category": "workflow",
+          "files": [
+            {
+              "status": "A",
+              "path": ".github/workflows/graph-blocked-sources.yml"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "commit": "cdfb1e07baa0c70025217075e45f0dc23961e79f",
       "parent": "e7353612469f9a0c478ae6ec965c0bb79b46fad9",
       "date": "2026-12-09T22:09:14-05:00",
