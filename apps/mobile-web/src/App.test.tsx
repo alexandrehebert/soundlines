@@ -27,8 +27,11 @@ it.each([false, true])('only offers playback after the manifest confirms a previ
   const { App } = await import('./App.tsx')
   const { container } = render(<App />)
   const feed = screen.getByRole('region', { name: 'Discover feed' })
-  const [firstCard] = await within(feed).findAllByRole('article')
-  const card = within(firstCard)
+  await within(feed).findAllByRole('article')
+  Object.defineProperty(feed, 'clientHeight', { value: 600 })
+  feed.scrollTop = 4 * feed.clientHeight
+  fireEvent.scroll(feed)
+  const card = within(await within(feed).findByRole('article', { name: 'Disco' }))
   const genre = card.getByRole('heading', { level: 1 }).textContent!.trim()
   const node = (graph as MusicGraph).nodes.find(({ name, type }) => type === 'genre' && name === genre)!
 
