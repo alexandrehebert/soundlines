@@ -12,6 +12,22 @@ Graph summaries count added, updated and removed entities; follow the commit lin
 The [full JSON audit](./docs/changelog/changelog.json) records every changed file, its Git status and all changed graph entity IDs.
 Preview/loop entries document committed assets and production records, not untracked raw renders or listening approval.
 
+## 2026-12-10 — Verify sources for recent Copilot graph additions
+
+[8944cc33](https://github.com/alexandrehebert/soundlines/commit/8944cc33edebb68cbe93226e7ea6688590b63e2a)
+
+Graph nodes: +0 / ~6 / -0.
+
+Graph edges: +0 / ~4 / -0.
+
+- graph: 18 changed files
+
+## 2026-12-10 — docs: sync graph source access
+
+[c2f387fb](https://github.com/alexandrehebert/soundlines/commit/c2f387fb298eeb055212409a7896c62f6b589c9b)
+
+- graph: 1 changed file
+
 ## 2026-12-10 — Automatically sync the graph source access record
 
 [4a7b44b6](https://github.com/alexandrehebert/soundlines/commit/4a7b44b6b9cf32add3225b6ce3ff13ac8948b6e4)

@@ -2,6 +2,187 @@
   "version": 4,
   "entries": [
     {
+      "commit": "8944cc33edebb68cbe93226e7ea6688590b63e2a",
+      "parent": "c2f387fb298eeb055212409a7896c62f6b589c9b",
+      "date": "2026-12-10T12:07:33-05:00",
+      "subject": "Verify sources for recent Copilot graph additions",
+      "merge": false,
+      "entities": [
+        {
+          "category": "graph",
+          "items": [
+            {
+              "id": "artist:bana",
+              "name": "Bana",
+              "status": "updated"
+            },
+            {
+              "id": "artist:calypso-rose",
+              "name": "Calypso Rose",
+              "status": "updated"
+            },
+            {
+              "id": "artist:cesaria-evora",
+              "name": "Cesária Évora",
+              "status": "updated"
+            },
+            {
+              "id": "artist:eyehategod",
+              "name": "Eyehategod",
+              "status": "updated"
+            },
+            {
+              "id": "artist:ildo-lobo",
+              "name": "Ildo Lobo",
+              "status": "updated"
+            },
+            {
+              "id": "artist:iron-monkey",
+              "name": "Iron Monkey",
+              "status": "updated"
+            },
+            {
+              "id": "genre:morna",
+              "name": "Morna",
+              "status": "updated"
+            },
+            {
+              "id": "genre:sludge-metal",
+              "name": "Sludge metal",
+              "status": "updated"
+            },
+            {
+              "id": "genre:soca",
+              "name": "Soca",
+              "status": "updated"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/audits/graph-edge-coverage.csv"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/audits/graph-edges-034-copilot-source-followup.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/edges/key__bana-morna.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/edges/key__calypso-rose-soca.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/edges/key__cesaria-evora-morna.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/edges/key__ildo-lobo-morna.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/fetch-status.jsonl"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/nodes/artist/bana.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/nodes/artist/cesaria-evora.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/nodes/artist/eyehategod.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/nodes/artist/ildo-lobo.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/nodes/artist/iron-monkey.md"
+            },
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/nodes/genre/sludge-metal.md"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.de.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.es.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.fr.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.it.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.json"
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "nodes": {
+          "added": [],
+          "updated": [
+            "artist:bana",
+            "artist:cesaria-evora",
+            "artist:eyehategod",
+            "artist:ildo-lobo",
+            "artist:iron-monkey",
+            "genre:sludge-metal"
+          ],
+          "removed": []
+        },
+        "edges": {
+          "added": [],
+          "updated": [
+            "key:bana-morna",
+            "key:calypso-rose-soca",
+            "key:cesaria-evora-morna",
+            "key:ildo-lobo-morna"
+          ],
+          "removed": []
+        }
+      }
+    },
+    {
+      "commit": "c2f387fb298eeb055212409a7896c62f6b589c9b",
+      "parent": "1c7c9fd19a4bc3a7b039c6513386b7569c28e870",
+      "date": "2026-12-10T17:01:16Z",
+      "subject": "docs: sync graph source access",
+      "merge": false,
+      "entities": [],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/graph/source-access.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "commit": "4a7b44b6b9cf32add3225b6ce3ff13ac8948b6e4",
       "parent": "baabfc4c0bb5d8616c44d59e3c0aac52b0fdff73",
       "date": "2026-12-10T11:52:35-05:00",
