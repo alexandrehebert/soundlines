@@ -2,6 +2,102 @@
   "version": 4,
   "entries": [
     {
+      "commit": "0d4a701ca9a7df3b90e930aa9edaa0eb3fd02434",
+      "parent": "6388718b8d05d560b7d8db1bd8fdc685df435e09",
+      "date": "2026-12-10T02:38:22Z",
+      "subject": "Add Frank Sinatra to vocal jazz graph",
+      "merge": false,
+      "entities": [
+        {
+          "category": "graph",
+          "items": [
+            {
+              "id": "artist:frank-sinatra",
+              "name": "Frank Sinatra",
+              "status": "added"
+            },
+            {
+              "id": "genre:vocal-jazz",
+              "name": "Vocal jazz",
+              "status": "updated"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "category": "graph",
+          "files": [
+            {
+              "status": "M",
+              "path": "docs/graph/evidence/audits/graph-edge-coverage.csv"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/edges/key__frank-sinatra-vocal-jazz.md"
+            },
+            {
+              "status": "A",
+              "path": "docs/graph/evidence/nodes/artist/frank-sinatra.md"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.de.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.es.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.fr.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.it.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/graph.json"
+            },
+            {
+              "status": "M",
+              "path": "packages/catalogue/data/review-status.json"
+            }
+          ]
+        },
+        {
+          "category": "app",
+          "files": [
+            {
+              "status": "M",
+              "path": "apps/mobile-web/src/App.test.tsx"
+            },
+            {
+              "status": "M",
+              "path": "apps/web/src/graph/catalogue.test.ts"
+            }
+          ]
+        }
+      ],
+      "graph": {
+        "nodes": {
+          "added": [
+            "artist:frank-sinatra"
+          ],
+          "updated": [],
+          "removed": []
+        },
+        "edges": {
+          "added": [
+            "key:frank-sinatra-vocal-jazz"
+          ],
+          "updated": [],
+          "removed": []
+        }
+      }
+    },
+    {
       "commit": "bf454d993d77e0bf4a7635ec9ff4c45e38b99ae6",
       "parent": "e7678c07197ded6a222cb6b0c1327eda6a9463bb",
       "date": "2026-11-16T19:00:30-05:00",

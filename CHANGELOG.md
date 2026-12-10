@@ -12,6 +12,17 @@ Graph summaries count added, updated and removed entities; follow the commit lin
 The [full JSON audit](./docs/changelog/changelog.json) records every changed file, its Git status and all changed graph entity IDs.
 Preview/loop entries document committed assets and production records, not untracked raw renders or listening approval.
 
+## 2026-12-10 — Add Frank Sinatra to vocal jazz graph
+
+[0d4a701c](https://github.com/alexandrehebert/soundlines/commit/0d4a701ca9a7df3b90e930aa9edaa0eb3fd02434)
+
+Graph nodes: +1 / ~0 / -0.
+
+Graph edges: +1 / ~0 / -0.
+
+- graph: 9 changed files
+- app: 2 changed files
+
 ## 2026-11-16 — Resolve App quality lint warnings
 
 [bf454d99](https://github.com/alexandrehebert/soundlines/commit/bf454d993d77e0bf4a7635ec9ff4c45e38b99ae6)
