@@ -124,6 +124,22 @@ Keep `en.wikipedia.org` and `musicbrainz.org` allowlisted so the agent can disco
 through their APIs instead of guessing them; it prefers hosts the graph already cites.
 See [GitHub's firewall documentation](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-the-firewall).
 
+The [source access record](./graph/source-access.json) tracks the repository's custom allowlist,
+historical firewall blocks, and maintainer decisions to keep sources blocked. The daily
+workflow refreshes it from GitHub and commits only when its contents change. Domain rules cover
+the listed host and its subdomains. Path-specific rules remain visible in the allowlist and
+require the original warning to determine whether they cover a particular blocked request.
+
+Apply `graph:source-denied` to a blocked-source issue to record a decision to keep the host
+blocked, and record the reason on the issue. Removing the label reverses the decision on the
+next sync. GitHub's Copilot settings govern live access, so narrow or remove overlapping
+allowlist rules there if needed.
+
+To enable live allowlist sync, set the repository Actions secret `COPILOT_FIREWALL_READ_TOKEN`
+to a fine-grained token scoped to this repository with **Copilot agent settings: Read**.
+If GitHub denies settings access, the workflow logs a warning, keeps its last allowlist, and
+continues updating observed blocks and deny decisions from issues.
+
 The [Graph blocked sources workflow](../.github/workflows/graph-blocked-sources.yml) checks the
 past seven days of completed Copilot Actions runs daily. It uses the Copilot-linked graph issue
 to identify graph work, then checks the job logs, PR body, and Copilot comments for firewall

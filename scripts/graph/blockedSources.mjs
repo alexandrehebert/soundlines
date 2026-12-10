@@ -1,7 +1,8 @@
 import { isIP } from 'node:net'
 import { stripVTControlCharacters } from 'node:util'
 
-const label = 'graph:blocked-source'
+export const blockedSourceLabel = 'graph:blocked-source'
+export const deniedSourceLabel = 'graph:source-denied'
 const copilotLogins = ['Copilot', 'copilot-swe-agent', 'copilot-swe-agent[bot]']
 const addressList = 'I tried to connect to the following addresses, but was blocked by firewall rules:'
 
@@ -46,15 +47,15 @@ export function blockedHosts(text, { log = false } = {}) {
   return hosts
 }
 
-function githubApi(base, token) {
-  return async (path, { body, optional = [], plain = false } = {}) => {
+export function githubApi(base, token) {
+  return async (path, { body, method = body ? 'POST' : 'GET', optional = [], plain = false } = {}) => {
     const response = await fetch(`${base}/${path}`, {
-      method: body ? 'POST' : 'GET',
+      method,
       headers: {
         Authorization: `Bearer ${token}`,
         Accept: 'application/vnd.github+json',
         'Content-Type': 'application/json',
-        'X-GitHub-Api-Version': '2022-11-28',
+        'X-GitHub-Api-Version': '2026-03-10',
       },
       body: body && JSON.stringify(body),
       signal: AbortSignal.timeout(30_000),
@@ -72,6 +73,19 @@ async function* pages(api, path, key) {
     const items = key ? response[key] : response
     yield* items
     if (items.length < 100) return
+  }
+}
+
+export async function ensureLabel(api, name, color, description) {
+  if (!await api(`labels/${encodeURIComponent(name)}`, { optional: [404] })) {
+    await api('labels', { body: { name, color, description } })
+  }
+}
+
+export async function* blockedSourceIssues(api) {
+  for await (const issue of pages(api, `issues?state=all&labels=${encodeURIComponent(blockedSourceLabel)}`)) {
+    const host = issue.body?.match(/^<!-- graph-blocked-source: ([a-z0-9.-]+) -->$/m)?.[1]
+    if (!issue.pull_request && issue.user?.login === 'github-actions[bot]' && host) yield { host, issue }
   }
 }
 
@@ -138,27 +152,22 @@ export async function reviewBlockedSources({ api, repo, server, runId = '', now 
   }
 
   if (sources.size === 0) return []
-  if (!await api(`labels/${encodeURIComponent(label)}`, { optional: [404] })) {
-    await api('labels', { body: { name: label, color: 'D4C5F9', description: 'Copilot firewall destinations to review' } })
-  }
+  await ensureLabel(api, blockedSourceLabel, 'D4C5F9', 'Copilot firewall destinations to review')
 
   const recorded = new Set()
-  for await (const issue of pages(api, `issues?state=all&labels=${encodeURIComponent(label)}`)) {
-    const host = issue.body?.match(/^<!-- graph-blocked-source: ([a-z0-9.-]+) -->$/m)?.[1]
-    if (!issue.pull_request && issue.user?.login === 'github-actions[bot]' && host) recorded.add(host)
-  }
+  for await (const { host } of blockedSourceIssues(api)) recorded.add(host)
   const created = []
   for (const [host, link] of sources) {
     if (recorded.has(host)) continue
     const issue = await api('issues', {
       body: {
         title: `Graph source blocked: ${host}`.slice(0, 256),
-        labels: [label],
+        labels: [blockedSourceLabel],
         body: [
           `<!-- graph-blocked-source: ${host} -->`,
           `GitHub Copilot reported a firewall block for \`${host}\` while working on a graph contribution.`,
           `[See the original warning](${link}) for the requested address and context.`,
-          'Review whether this source belongs in the Copilot cloud agent allowlist. If approved, add the narrowest trusted rule in the repository’s Copilot internet access settings. Close this issue once you’ve recorded your decision.',
+          'If approved, apply the narrowest trusted rule in the repository’s Copilot internet access settings. If you decide to keep this source blocked, document why here and apply the `graph:source-denied` label. Close this issue once you’ve recorded your decision.',
         ].join('\n\n'),
       },
     })
